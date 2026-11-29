@@ -20,11 +20,11 @@
     "069620"
   ],
   "current_status": {
-    "stage": "Phase 1 IND filed in Korea (April 2026); first-patient dosing targeted within 2026",
-    "stage_ko": "국내 임상 1상 IND 신청(2026년 4월); 2026년 내 첫 환자 투여 목표",
+    "stage": "Phase 1 IND approved by Korea's MFDS (announced Nov 19, 2026) for TION-L002, the program's now-named once-monthly semaglutide candidate; first-patient dosing not yet begun",
+    "stage_ko": "식약처가 월 1회 세마글루타이드 후보물질 TION-L002(이번에 처음 명명됨)의 임상 1상 IND를 승인했다(2026년 11월 19일 발표); 첫 환자 투여는 아직 시작되지 않았다",
     "stage_label": "IND filed",
-    "stage_evidence": "Phase 1 IND filed in Korea (April 2026); first-patient dosing not yet begun, targeted within 2026.",
-    "stage_evidence_ko": "국내 임상 1상 IND 신청(2026년 4월). 첫 환자 투여는 아직 시작되지 않았으며 2026년 내 목표이다.",
+    "stage_evidence": "Korea's regulator approved the Phase 1 IND for TION-L002 (announced Nov 19, 2026), but dosing has not yet begun -- per the stage-scoring rule, this stays IND filed until dosing actually starts.",
+    "stage_evidence_ko": "한국 식약처가 TION-L002의 임상 1상 IND를 승인했다(2026년 11월 19일 발표). 투여는 아직 시작되지 않아, 단계 평가 규칙에 따라 실제 투여가 시작되기 전까지는 IND 신청 단계를 유지한다.",
     "molecule_class": [
       "semaglutide"
     ],
@@ -36,10 +36,25 @@
     "partner_ko": "티온랩테라퓨틱스",
     "data_point": "Semaglutide loaded at ~20% density in microspheres; delivered in a 1 mL injection volume",
     "data_point_ko": "미립구에 세마글루타이드를 약 20% 밀도로 탑재; 1 mL 주사 용량으로 투여",
-    "last_updated": "2026-05-08",
-    "last_checked": "2026-11-26"
+    "last_updated": "2026-11-19",
+    "last_checked": "2026-11-30"
   },
   "finding_history": [
+    {
+      "id": "f-2026-11-19-001",
+      "date": "2026-11-19",
+      "type": "regulatory",
+      "summary": "Daewoong Pharmaceutical announced that Korea's drug regulator approved the IND for a Phase 1 trial of TION-L002, the once-monthly semaglutide-based long-acting injectable it is developing with TionLab Therapeutics -- the first time this program has been named with its own development code. The Phase 1 trial will assess safety and pharmacokinetics against a control, using the same CURE (Daewoong) plus Quject Sphere (TionLab) combination platform described in the companies' May 2026 partnership announcement.",
+      "summary_ko": "대웅제약은 티온랩테라퓨틱스와 공동 개발 중인 월 1회 세마글루타이드 기반 장기지속형 주사제 후보물질 TION-L002의 임상 1상 IND가 한국 식약처의 승인을 받았다고 발표했다 -- 이 프로그램이 자체 개발 코드명으로 명명된 것은 이번이 처음이다. 임상 1상은 대조군과 비교해 안전성과 약동학을 평가하며, 2026년 5월 양사의 파트너십 발표에서 설명된 것과 동일한 CURE(대웅제약)와 Quject Sphere(티온랩) 결합 플랫폼을 사용한다.",
+      "source": {
+        "name": "BioSpectator, corroborated by MedigateNews",
+        "publication": "BioSpectator",
+        "url": "https://www.biospectator.com/news/view/30463",
+        "tier": 2
+      },
+      "confidence": "confirmed",
+      "verification_note": "Found via this run's Track A breadth-first query (alias: Quject Sphere); mt.co.kr's original report is on the blocked-host list, so read via the independently bylined BioSpectator report, corroborated by a second independent outlet (MedigateNews, 2026-11-20). Event (2026-11-19) predates this run's freshness window (window_start 2026-11-27T06:08:18+09:00), so this is a discovered-late item, not headline news. Proposes 'TION-L002' as a new alias for the admin to add to this record."
+    },
     {
       "id": "f-2026-05-08-001",
       "date": "2026-05-08",
