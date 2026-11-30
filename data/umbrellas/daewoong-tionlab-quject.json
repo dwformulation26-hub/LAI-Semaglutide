@@ -37,7 +37,7 @@
     "data_point": "Semaglutide loaded at ~20% density in microspheres; delivered in a 1 mL injection volume",
     "data_point_ko": "미립구에 세마글루타이드를 약 20% 밀도로 탑재; 1 mL 주사 용량으로 투여",
     "last_updated": "2026-11-19",
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-01"
   },
   "finding_history": [
     {
@@ -93,6 +93,21 @@
         "tier": 2
       },
       "confidence": "unverified"
+    },
+    {
+      "id": "f-2024-12-12-001",
+      "date": "2024-12-12",
+      "type": "deal_partnership",
+      "summary": "Asia Economy reported that Daewoong Pharmaceutical signed a joint development agreement for a once-monthly, semaglutide-based long-acting injectable with TionLab Therapeutics, Daehan New Pharm and Darim Biotech (an English-language version of the same coverage instead names a 'Darim Yanghaeng' representative, and the relationship between that name and Darim Biotech is not clear from the sources found). The four-party deal pools each company's preclinical, clinical, development and regulatory capabilities, applying TionLab's Quject®Sphere long-acting delivery platform; the program was then at the preclinical stage, working on GLP toxicology and clinical-dose selection ahead of formulation optimization and a planned domestic Phase 1 IND filing. This appears to be the original agreement underlying the partnership the companies again announced in May 2026.",
+      "summary_ko": "아시아경제 보도에 따르면 대웅제약은 티온랩테라퓨틱스, 대한뉴팜, 다림바이오텍과 월 1회 투여 세마글루타이드 기반 장기지속형 주사제 공동 개발 계약을 체결했다(동일 보도의 영문판에는 '다림양행' 측 인사가 소개되어 있어, 이 명칭과 다림바이오텍의 관계는 확인된 자료만으로는 명확하지 않다). 4개사 계약은 각 사의 비임상·임상·개발·허가 역량을 결집하는 것으로, 티온랩의 장기지속형 전달 플랫폼 '큐젝트스피어(Quject®Sphere)'를 적용한다. 당시 프로그램은 전임상 단계로 GLP 독성시험과 임상 용량 설정을 진행 중이었으며, 이후 제형 최적화와 국내 임상 1상 IND 신청을 계획하고 있었다. 이는 양사가 2026년 5월 다시 발표한 파트너십의 원 계약으로 보인다.",
+      "source": {
+        "name": "Asia Economy (Asiae)",
+        "publication": "Asia Economy",
+        "url": "https://www.asiae.co.kr/en/article/2024121208471887908",
+        "tier": 2
+      },
+      "confidence": "unverified",
+      "verification_note": "Found via this run's Track B1 cross-class wire-skim query (\"초장기 지속형 비만 주사제 미립구\"), surfaced through a follow-up search on the consortium naming. Fuzzy-matches strongly to this already-tracked umbrella (same program, same Quject Sphere platform), so logged here per the candidate pipeline's step 3 rather than queued as a candidate. Read via search snippet only, not direct fetch. Dated 2024-12-12, well before this run's freshness window, so logged as discovered-late. Daehan New Pharm and Darim Biotech are proposed as new aliases for the admin to add to this record; their relationship to the 'Darim Yanghaeng' name used in the English-language coverage is unresolved and should be checked before adding an alias for that variant."
     }
   ]
 }

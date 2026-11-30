@@ -35,6 +35,21 @@
   },
   "finding_history": [
     {
+      "id": "f-2026-05-10-001",
+      "date": "2026-05-10",
+      "type": "trial_data_readout",
+      "summary": "A Hankyung report said Dongkook Pharmaceutical completed non-clinical proof-of-concept for a 2-month sustained-release obesity formulation built on its in-house microsphere technology, confirming stable drug release within the therapeutic blood-concentration range over two months while suppressing the initial burst release. The company said it is targeting technology licensing and global expansion; the article did not name a specific molecule for this formulation.",
+      "summary_ko": "한국경제 보도에 따르면 동국제약은 자체 마이크로스피어 기술로 개발 중인 2개월 지속형 비만 제형의 비임상 개념검증(PoC)을 완료했으며, 초기 과다 방출을 억제하면서도 2개월간 유효 혈중농도 범위에서 약물이 안정적으로 지속 방출되는 것을 확인했다. 회사는 기술이전과 글로벌 진출을 목표로 한다고 밝혔다. 기사는 이 제형의 구체적인 분자명을 명시하지 않았다.",
+      "source": {
+        "name": "Hankyung",
+        "publication": "Hankyung",
+        "url": "https://www.hankyung.com/article/2026051065621",
+        "tier": 2
+      },
+      "confidence": "unverified",
+      "verification_note": "Found via this run's Track B1 cross-class wire-skim query (\"초장기 지속형 비만 주사제 미립구\"); fuzzy-matches strongly to this already-tracked umbrella, so logged here per the candidate pipeline's step 3 rather than queued as a candidate. hankyung.com is on the blocked-host list, so read via search snippet only, not direct fetch. Dated 2026-05-10, well before this run's freshness window, so logged as discovered-late."
+    },
+    {
       "id": "f-2026-02-06-001",
       "date": "2026-02-06",
       "type": "trial_data_readout",
