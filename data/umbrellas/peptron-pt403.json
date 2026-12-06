@@ -14,7 +14,8 @@
     "PT403",
     "SmartDepot",
     "SmartDepot™",
-    "087010"
+    "087010",
+    "PT404"
   ],
   "current_status": {
     "stage": "Phase 1 IND cleared by Korea's MFDS (announced Nov 19, 2026); first-subject dosing targeted for December 2026, not yet begun. Non-exclusive research collaboration with Eli Lilly ongoing.",
@@ -23,10 +24,23 @@
     "stage_evidence": "MFDS cleared the Phase 1 IND (announced Nov 19, 2026), but dosing of the first subject has not yet begun (targeted for December 2026) -- per the stage-scoring rule, this stays IND filed until dosing actually starts.",
     "stage_evidence_ko": "식약처가 임상 1상 IND를 승인했다고 밝혔다(2026년 11월 19일 발표). 첫 대상자 투여는 아직 시작되지 않았다(2026년 12월 목표). 단계 평가 규칙에 따라 실제 투여가 시작되기 전까지는 IND filed 단계를 유지한다.",
     "molecule_class": [
-      "semaglutide"
+      "semaglutide",
+      "tirzepatide"
     ],
-    "molecule_evidence": "PT403 is SmartDepot PLGA semaglutide. The Lilly collaboration explicitly does NOT include tirzepatide.",
-    "molecule_evidence_ko": "PT403은 SmartDepot PLGA 세마글루타이드다. Lilly 협력에는 터제파타이드가 명시적으로 포함되지 않는다.",
+    "molecule_evidence": "PT403 is SmartDepot PLGA semaglutide; the Lilly collaboration explicitly does NOT include tirzepatide. Separately, Peptron's own patent EP4635483A1 (priority date 2022-12-16) discloses an independently formulated SmartDepot tirzepatide microsphere (PT404, Example 10) with rat PK data, establishing a second, self-funded molecule under this umbrella.",
+    "molecule_evidence_ko": "PT403은 SmartDepot PLGA 세마글루타이드다. Lilly 협력에는 터제파타이드가 명시적으로 포함되지 않는다. 이와 별도로 Peptron 자체 특허 EP4635483A1(우선일 2022-12-16)은 랫드 약동학 데이터를 포함해 독립적으로 제형화된 SmartDepot 터제파타이드 미립구(PT404, 실시예 10)를 개시하고 있으며, 이는 본 엄브렐라 하의 두 번째 자체 개발 분자로 확인된다.",
+    "molecule_stages": {
+      "semaglutide": {
+        "stage_label": "IND filed",
+        "stage_evidence": "PT403's Phase 1 IND was cleared by Korea's MFDS (announced Nov 19, 2026); dosing of the first subject has not yet begun.",
+        "stage_evidence_ko": "PT403의 임상 1상 IND가 한국 식약처의 승인을 받았다(2026년 11월 19일 발표). 첫 대상자 투여는 아직 시작되지 않았다."
+      },
+      "tirzepatide": {
+        "stage_label": "Preclinical",
+        "stage_evidence": "PT404's tirzepatide SmartDepot microsphere has rat PK data over 35 days (EP4635483A1, Example 10) but no IND filing or clinical data disclosed -- a distinct, earlier-stage asset from PT403's semaglutide IND.",
+        "stage_evidence_ko": "PT404의 터제파타이드 SmartDepot 미립구는 35일간의 랫드 약동학 데이터(EP4635483A1 실시예 10)는 있으나 IND 신청이나 임상 데이터는 공개되지 않았다. 이는 PT403의 세마글루타이드 IND와는 별개의, 더 초기 단계의 자산이다."
+      }
+    },
     "dosing_target": "Monthly",
     "dosing_target_ko": "월 1회",
     "partner": "Eli Lilly (non-exclusive worldwide license for internal R&D use of SmartDepot; evaluation period extended Dec 2025 to up to 24 months)",
@@ -51,7 +65,10 @@
       },
       "confidence": "confirmed",
       "date_basis": "inferred",
-      "verification_note": "Found via this run's Track B1 cross-class search ('sustained-release microsphere peptide obesity'); the article bylines Peptron as 'Peptidron', a typo confirmed by a follow-up search matching it to Peptron's PT403 program. Read from search snippets only -- view.asiae.co.kr already on the blocked-host list. Event (2026-06-19) predates this run's freshness window (window_start 2026-10-26), so this is a discovered-late item, not headline news. Not counted toward molecule_class (already semaglutide) or stage_label (a patent notice of allowance, not clinical progress)."
+      "verification_note": "Found via this run's Track B1 cross-class search ('sustained-release microsphere peptide obesity'); the article bylines Peptron as 'Peptidron', a typo confirmed by a follow-up search matching it to Peptron's PT403 program. Read from search snippets only -- view.asiae.co.kr already on the blocked-host list. Event (2026-06-19) predates this run's freshness window (window_start 2026-10-26), so this is a discovered-late item, not headline news. Not counted toward molecule_class (already semaglutide) or stage_label (a patent notice of allowance, not clinical progress).",
+      "molecules": [
+        "semaglutide"
+      ]
     },
     {
       "id": "f-2026-10-01-001",
@@ -66,7 +83,10 @@
         "tier": 2
       },
       "confidence": "confirmed",
-      "verification_note": "Independent second-outlet corroboration of f-2026-09-28-001's single-sourced patent event, found via this run's Track A breadth-first query (alias: PT403) and Track B1 class queries; read from search snippets only, asiae.co.kr (view.asiae.co.kr) already on the blocked-host list. molecule_class left unchanged at [\"semaglutide\"] this run -- the patent and PT404 reporting still describe a distinct candidate/IP position, not a formulated asset under this umbrella's own PT403 program; see current_status.molecule_evidence. PT404 is still not in this record's own aliases array; repeating the proposal that the admin add it."
+      "verification_note": "Independent second-outlet corroboration of f-2026-09-28-001's single-sourced patent event, found via this run's Track A breadth-first query (alias: PT403) and Track B1 class queries; read from search snippets only, asiae.co.kr (view.asiae.co.kr) already on the blocked-host list. molecule_class left unchanged at [\"semaglutide\"] this run -- the patent and PT404 reporting still describe a distinct candidate/IP position, not a formulated asset under this umbrella's own PT403 program; see current_status.molecule_evidence. PT404 is still not in this record's own aliases array; repeating the proposal that the admin add it.",
+      "molecules": [
+        "semaglutide"
+      ]
     },
     {
       "id": "f-2026-09-28-001",
@@ -81,7 +101,10 @@
         "tier": 2
       },
       "confidence": "unverified",
-      "verification_note": "Single-source this run -- no independently bylined second outlet covering this specific Sept 28, 2026 patent registration was found, so it does not meet the Tier 1/two-independent-Tier-2 confirmation bar. Not counted toward molecule_class (current_status.molecule_class left unchanged at [\"semaglutide\"] this run). Resolves part of the watchlist rotation list's 'pt404' alias-gap entry -- 'PT404' is not yet in this record's own aliases array; propose the admin add it."
+      "verification_note": "Single-source this run -- no independently bylined second outlet covering this specific Sept 28, 2026 patent registration was found, so it does not meet the Tier 1/two-independent-Tier-2 confirmation bar. Not counted toward molecule_class (current_status.molecule_class left unchanged at [\"semaglutide\"] this run). Resolves part of the watchlist rotation list's 'pt404' alias-gap entry -- 'PT404' is not yet in this record's own aliases array; propose the admin add it.",
+      "molecules": [
+        "semaglutide"
+      ]
     },
     {
       "id": "f-2026-06-09-001",
@@ -94,7 +117,10 @@
         "url": "https://www.koreabiomed.com/news/articleView.html?idxno=31960",
         "tier": 2
       },
-      "confidence": "confirmed"
+      "confidence": "confirmed",
+      "molecules": [
+        "semaglutide"
+      ]
     },
     {
       "id": "f-2026-06-09-002",
@@ -107,7 +133,10 @@
         "url": "https://www.koreabiomed.com/news/articleView.html?idxno=31960",
         "tier": 2
       },
-      "confidence": "unverified"
+      "confidence": "unverified",
+      "molecules": [
+        "semaglutide"
+      ]
     },
     {
       "id": "f-2026-07-10-001",
@@ -120,7 +149,10 @@
         "url": "https://www.koreabiomed.com/news/articleView.html?idxno=32386",
         "tier": 2
       },
-      "confidence": "unverified"
+      "confidence": "unverified",
+      "molecules": [
+        "semaglutide"
+      ]
     },
     {
       "id": "f-2025-12-16-001",
@@ -133,7 +165,10 @@
         "url": "https://www.koreabiomed.com/news/articleView.html?idxno=29989",
         "tier": 2
       },
-      "confidence": "unverified"
+      "confidence": "unverified",
+      "molecules": [
+        "semaglutide"
+      ]
     },
     {
       "id": "f-2026-08-25-001",
@@ -146,7 +181,10 @@
         "url": "https://www.etoday.co.kr/news/view/2618057",
         "tier": 2
       },
-      "confidence": "confirmed"
+      "confidence": "confirmed",
+      "molecules": [
+        "semaglutide"
+      ]
     },
     {
       "id": "f-2025-01-23-001",
@@ -162,7 +200,10 @@
       },
       "confidence": "unverified",
       "verification_note": "Read from a search-engine summary only (koreabiomed.com refused a direct fetch), so the article text and publish date were not checked against the page itself.",
-      "date_basis": "inferred"
+      "date_basis": "inferred",
+      "molecules": [
+        "semaglutide"
+      ]
     },
     {
       "id": "f-2026-11-19-001",
@@ -176,7 +217,29 @@
         "url": "https://www.biospectator.com/news/view/30468",
         "tier": 2
       },
-      "confidence": "confirmed"
+      "confidence": "confirmed",
+      "molecules": [
+        "semaglutide"
+      ]
+    },
+    {
+      "id": "f-2026-12-06-002",
+      "date": "2022-12-16",
+      "type": "regulatory",
+      "summary": "Peptron's European patent application EP4635483A1 (SmartDepot GLP-1 receptor agonist microsphere systems), filed with a priority date of 2022-12-16 and published 2025-10-22, discloses a tirzepatide-loaded PLGA microsphere formulation (Example 10: 20µm mean diameter, 11.3% w/w tirzepatide) with rat pharmacokinetic data over 35 days (cumulative release 1.5% day 1, 36.8% day 7, 92.1% day 21, 99.7% day 28; relative AUC 67.4%), meeting the application's own extended-release criteria. This is a distinct, independently formulated tirzepatide program (PT404) alongside PT403's Lilly-licensed semaglutide work, which the Lilly collaboration explicitly excludes.",
+      "summary_ko": "Peptron의 유럽 특허출원 EP4635483A1(SmartDepot GLP-1 수용체 작용제 미립구 제형)은 우선일 2022-12-16, 공개일 2025-10-22로, 터제파타이드를 탑재한 PLGA 미립구 제형(실시예 10: 평균 입경 20µm, 터제파타이드 11.3%w/w)과 함께 35일간의 랫드 약동학 데이터(1일차 누적 방출 1.5%, 7일차 36.8%, 21일차 92.1%, 28일차 99.7%, 상대 AUC 67.4%)를 개시하고 있으며, 이는 출원서 자체의 서방형 기준을 충족한다. 이는 PT403의 Lilly 라이선스 세마글루타이드 작업과는 별개로 독립적으로 제형화된 터제파타이드 프로그램(PT404)이며, Lilly 협력에는 터제파타이드가 명시적으로 포함되지 않는다.",
+      "source": {
+        "name": "EP4635483A1 - Semaglutide depot systems and use thereof",
+        "publication": "European Patent Office / Google Patents",
+        "url": "https://patents.google.com/patent/EP4635483A1/en",
+        "tier": 1
+      },
+      "confidence": "confirmed",
+      "molecules": [
+        "tirzepatide"
+      ],
+      "date_basis": "stated",
+      "verification_note": "Found via this run's Track B2 weekly Google Patents per-molecule sweep (tirzepatide + depot/sustained-release query). Logged under its priority date (2022-12-16), not the 2025-10-22 publication date, per the skill's patent-dating rule -- real but old news, captured now under the append-only rule rather than as a current-week headline. Per the skill, a patent may never advance stage_label; it is logged solely as molecule_class-supporting evidence for an independent tirzepatide asset (PT404) distinct from the semaglutide-only Lilly collaboration."
     }
   ]
 }

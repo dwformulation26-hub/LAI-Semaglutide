@@ -14,8 +14,8 @@
     "somapacitan-beco"
   ],
   "current_status": {
-    "stage": "Approved & marketed; originally approved for adult GHD (2020) and pediatric GHD (2023), expanded Feb 27, 2026 to three additional pediatric indications (idiopathic short stature, small-for-gestational-age without catch-up growth, Noonan syndrome growth failure); a further supplemental application for Turner syndrome is pending with a US decision expected later in 2026",
-    "stage_ko": "승인 및 시판. 당초 성인 GHD(2020년)와 소아 GHD(2023년)에 승인됐고, 2026년 2월 27일 소아 적응증 3건(특발성 저신장, 따라잡기 성장이 없는 부당경량아, 누난 증후군 성장 부전)으로 적응증이 확대됐다. 터너 증후군에 대한 추가 보충 신청은 계류 중이며 미국 결정은 2026년 후반 예상된다.",
+    "stage": "Approved & marketed; originally approved for adult GHD (2020) and pediatric GHD (2023), expanded Feb 27, 2026 to three additional pediatric indications (idiopathic short stature, small-for-gestational-age without catch-up growth, Noonan syndrome growth failure); FDA approved a fifth indication, Turner syndrome-associated growth failure, on 2026-11-20",
+    "stage_ko": "승인 및 시판. 당초 성인 GHD(2020년)와 소아 GHD(2023년)에 승인됐고, 2026년 2월 27일 소아 적응증 3건(특발성 저신장, 따라잡기 성장이 없는 부당경량아, 누난 증후군 성장 부전)으로 적응증이 확대됐다. FDA는 2026년 11월 20일 다섯 번째 적응증인 터너 증후군 관련 성장 부전을 승인했다.",
     "stage_label": "Approved / marketed",
     "stage_evidence": "Approved and marketed for adult and pediatric GHD, expanded to further pediatric indications Feb 2026.",
     "stage_evidence_ko": "성인 및 소아 GHD에 승인돼 시판 중이며, 2026년 2월 추가 소아 적응증으로 확대됐다.",
@@ -29,8 +29,8 @@
     "partner": null,
     "data_point": "REAL8 Phase 3 basket study: at week 52, once-weekly somapacitan showed comparable annualized height velocity to daily somatropin across ISS (10.2 vs 10.5 cm/yr), SGA (11.0 vs ~9.4-11.1 cm/yr across daily-dose arms), and Noonan syndrome (10.4 vs 9.2 cm/yr); FDA approved all three indications Feb 27, 2026",
     "data_point_ko": "REAL8 임상 3상 바스켓 시험: 52주차 주 1회 소마파시탄은 1일 1회 소마트로핀과 비슷한 연간 키 성장 속도를 보였다. ISS(10.2 vs 10.5 cm/yr), SGA(11.0 vs 1일 투여 용량군별 약 9.4-11.1 cm/yr), 누난 증후군(10.4 vs 9.2 cm/yr). FDA는 2026년 2월 27일 3개 적응증을 모두 승인했다.",
-    "last_updated": "2026-11-09",
-    "last_checked": "2026-11-29"
+    "last_updated": "2026-11-20",
+    "last_checked": "2026-12-06"
   },
   "finding_history": [
     {
@@ -88,6 +88,21 @@
       },
       "confidence": "unverified",
       "verification_note": "Single named trade-press source (Healio), not independently corroborated by a second outlet or a Novo Nordisk release in this run's search; found via this run's Sunday-only Track A search of a non_incretin/Approved-marketed umbrella. Event date is within this run's per-record freshness window (umbrella's own last_checked 2026-11-08)."
+    },
+    {
+      "id": "f-2026-12-06-001",
+      "date": "2026-11-20",
+      "type": "regulatory",
+      "summary": "FDA approved once-weekly Sogroya (somapacitan-beco) for children aged 2.5 years and older with growth failure associated with Turner syndrome, based on the Phase 3 REAL8 trial (105 treatment-naive, pre-pubertal patients aged 2.5-10, randomized 2:1 to somapacitan or daily somatropin), which showed noninferior annualized height velocity at 52 weeks (8.9 cm/year vs. 9.7 cm/year for daily somatropin). This is Sogroya's fifth approved indication.",
+      "summary_ko": "FDA는 2026년 11월 20일 터너 증후군 관련 성장 부전이 있는 2.5세 이상 소아를 대상으로 주 1회 Sogroya(소마파시탄-베코)를 승인했다. 이는 임상 3상 REAL8 시험(치료 경험이 없는 사춘기 이전 2.5-10세 환자 105명을 소마파시탄군과 1일 1회 소마트로핀군에 2:1로 무작위 배정) 결과에 근거하며, 52주차 연간 키 성장 속도가 소마파시탄 8.9cm/년, 1일 1회 소마트로핀 9.7cm/년으로 비열등성을 보였다. 이는 Sogroya의 다섯 번째 승인 적응증이다.",
+      "source": {
+        "name": "FDA approves Sogroya for children with Turner syndrome-associated growth failure",
+        "publication": "Healio",
+        "url": "https://www.healio.com/news/endocrinology/20261120/fda-approves-sogroya-for-children-with-turner-syndromeassociated-growth-failure",
+        "tier": 2
+      },
+      "confidence": "confirmed",
+      "verification_note": "Corroborated by two independent Tier 2 outlets beyond the cited one (Pharmacy Times, Contemporary Pediatrics, both dated 2026-11-20/11-23), meeting the Tier 1/2 confirmation bar. Found via this run's (2026-12-06) Sunday-only Track A pass of Approved/marketed non_incretin umbrellas; the event (2026-11-20) predates this record's prior last_checked (2026-11-29), so it is real news discovered late rather than this run's headline."
     }
   ]
 }

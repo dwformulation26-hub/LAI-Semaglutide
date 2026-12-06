@@ -14,8 +14,8 @@
     "Zoladex Implant"
   ],
   "current_status": {
-    "stage": "Approved; long-established GnRH-agonist implant for prostate cancer, breast cancer, and endometriosis. In Australia specifically, the 3.6mg/monthly implant is being delisted from the PBS on 2026-11-01 at AstraZeneca's own commercial request; AstraZeneca reversed an initial 6-month-only free-access plan and committed (2026-07-30) to supplying it indefinitely at no cost to patients with no suitable alternative. AstraZeneca is separately seeking to expand PBS reimbursement of the 10.8mg/3-month implant to hormone-receptor-positive breast cancer. Separately, Australia's PBAC recommended (special meeting 2026-07-30, outcome published Aug 2026) an unrestricted PBS listing for a rival GnRH agonist, triptorelin, specifically to backfill the gap left by the Zoladex 3.6mg delisting for breast cancer/endometriosis patients — a competitor product, not an AstraZeneca action, but directly relevant to Zoladex's Australian market position.",
-    "stage_ko": "승인 완료. 전립선암, 유방암, 자궁내막증 치료에 오랫동안 쓰여 온 GnRH 작용제 임플란트이다. 호주에서는 AstraZeneca 자체의 상업적 요청에 따라 3.6mg 월 1회 임플란트가 2026-11-01부로 PBS 등재에서 삭제될 예정이다. AstraZeneca는 당초 6개월 한정 무상 공급 계획을 철회하고, 적절한 대안이 없는 환자에게 무기한 무상 공급하겠다고 약속했다(2026-07-30). AstraZeneca는 이와 별도로 10.8mg 3개월 1회 임플란트의 PBS 급여를 호르몬 수용체 양성 유방암으로 확대하는 방안을 추진 중이다. 또한 호주 PBAC는 Zoladex 3.6mg 등재 삭제로 유방암·자궁내막증 환자에게 생기는 공백을 메우기 위해 경쟁 GnRH 작용제인 트립토렐린의 무제한 PBS 등재를 권고했다(2026-07-30 특별회의, 결과는 2026년 8월 공개). 이는 AstraZeneca의 조치가 아닌 경쟁 제품 관련 사안이지만 Zoladex의 호주 시장 입지와 직접 관련된다.",
+    "stage": "Approved; long-established GnRH-agonist implant for prostate cancer, breast cancer, and endometriosis. Australia's TGA approved an expanded indication for the 10.8mg/12-week implant to include ER-positive early and advanced breast cancer in pre/perimenopausal women, per an AusPAR finalized 2026-09-25; PBS reimbursement of that expanded indication is not yet confirmed. In Australia specifically, the 3.6mg/monthly implant is being delisted from the PBS on 2026-11-01 at AstraZeneca's own commercial request; AstraZeneca reversed an initial 6-month-only free-access plan and committed (2026-07-30) to supplying it indefinitely at no cost to patients with no suitable alternative. Separately, Australia's PBAC recommended (special meeting 2026-07-30, outcome published Aug 2026) an unrestricted PBS listing for a rival GnRH agonist, triptorelin, specifically to backfill the gap left by the Zoladex 3.6mg delisting for breast cancer/endometriosis patients — a competitor product, not an AstraZeneca action, but directly relevant to Zoladex's Australian market position.",
+    "stage_ko": "승인 완료. 전립선암, 유방암, 자궁내막증 치료에 오랫동안 쓰여 온 GnRH 작용제 임플란트이다. 호주 TGA는 10.8mg 12주 1회 임플란트의 적응증을 확대해 폐경 전·주변기 여성의 ER 양성 조기 및 진행성 유방암을 포함하도록 승인했으며, 이는 2026-09-25 확정된 AusPAR에 근거한다. 해당 확대 적응증에 대한 PBS 급여 여부는 아직 확인되지 않았다. 호주에서는 AstraZeneca 자체의 상업적 요청에 따라 3.6mg 월 1회 임플란트가 2026-11-01부로 PBS 등재에서 삭제될 예정이다. AstraZeneca는 당초 6개월 한정 무상 공급 계획을 철회하고, 적절한 대안이 없는 환자에게 무기한 무상 공급하겠다고 약속했다(2026-07-30). 또한 호주 PBAC는 Zoladex 3.6mg 등재 삭제로 유방암·자궁내막증 환자에게 생기는 공백을 메우기 위해 경쟁 GnRH 작용제인 트립토렐린의 무제한 PBS 등재를 권고했다(2026-07-30 특별회의, 결과는 2026년 8월 공개). 이는 AstraZeneca의 조치가 아닌 경쟁 제품 관련 사안이지만 Zoladex의 호주 시장 입지와 직접 관련된다.",
     "stage_label": "Approved / marketed",
     "stage_evidence": "Long-established, currently marketed GnRH-agonist implant; the Australian PBS delisting is a reimbursement change, not a development-stage change.",
     "stage_evidence_ko": "오래전부터 시판 중인 GnRH 작용제 임플란트로, 호주 PBS 등재 삭제는 급여 변경이지 개발 단계 변경이 아니다.",
@@ -30,7 +30,7 @@
     "data_point": "42,000+ signature patient petition preceded AstraZeneca's reversal to indefinite free supply in Australia (2026-07-30)",
     "data_point_ko": "42,000명 이상이 서명한 환자 청원 이후 AstraZeneca가 호주에서 무기한 무상 공급으로 방침을 바꿨다(2026-07-30)",
     "last_updated": "2026-09-28",
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-06"
   },
   "finding_history": [
     {
@@ -99,6 +99,21 @@
       },
       "confidence": "unverified",
       "verification_note": "Single-source only (no FDA Enforcement Report page or second independent outlet found this run), so logged as unverified per the Tier 1/2 confirmation rule despite the Tier-2 trade source. Older than this record's own freshness window (last_checked 2026-10-04), found via this run's Sunday-only Track A pass, so discovered-late rather than a headline item. The same source also cites an FDA Enforcement Report dated 2026-10-07 and gives an internally inconsistent lot-expiry date (Jan 2027 vs Jan 2028) that a direct FDA source should resolve on a future check."
+    },
+    {
+      "id": "f-2026-12-06-001",
+      "date": "2026-09-25",
+      "type": "regulatory",
+      "summary": "Australia's TGA approved an expanded indication for the 10.8mg/12-week Zoladex implant, covering ER-positive early and advanced breast cancer in premenopausal and perimenopausal women, per an AusPAR (Type C application) finalized on 2026-09-25. Studies supporting the approval compared the 12-weekly 10.8mg implant against the 4-weekly 3.6mg implant and found similar progression-free rates at week 24, with no new safety signals. PBS reimbursement of this expanded indication is not yet confirmed.",
+      "summary_ko": "호주 TGA는 10.8mg 12주 1회 Zoladex 임플란트의 적응증을 확대해 폐경 전·주변기 여성의 ER 양성 조기 및 진행성 유방암을 포함하도록 승인했으며, 이는 2026-09-25 확정된 AusPAR(Type C 신청)에 근거한다. 승인을 지지한 연구는 12주 1회 10.8mg 임플란트와 4주 1회 3.6mg 임플란트를 비교했으며, 24주차 무진행 생존률이 유사했고 새로운 안전성 신호는 없었다. 이 확대 적응증에 대한 PBS 급여 여부는 아직 확인되지 않았다.",
+      "source": {
+        "name": "AusPAR: Zoladex (goserelin) - Type C application to extend indication to ER-positive breast cancer",
+        "publication": "Therapeutic Goods Administration (TGA)",
+        "url": "https://www.tga.gov.au/sites/default/files/2026-09/auspar-zoladex-260925.pdf",
+        "tier": 1
+      },
+      "confidence": "confirmed",
+      "verification_note": "Tier 1 source (TGA AusPAR, Australian government regulator). Found via this run's (2026-12-06) Sunday-only Track A pass of Approved/marketed non_incretin umbrellas; the event (finalized 2026-09-25) predates this record's prior last_checked (2026-11-29), so it is real news discovered late rather than this run's headline. Distinct from the existing stage note that AstraZeneca was 'seeking to expand PBS reimbursement' of the same strength -- this finding is the TGA's actual indication approval, a separate and prior regulatory step from the PBS reimbursement decision."
     }
   ]
 }
