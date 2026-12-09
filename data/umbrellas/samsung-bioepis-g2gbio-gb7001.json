@@ -59,12 +59,12 @@
     },
     "dosing_target": "Monthly",
     "dosing_target_ko": "월 1회",
-    "partner": "Samsung Bioepis / Epis NexLab (full license on long-acting semaglutide asset + option on a 2nd asset + first-negotiation rights on 3 more undisclosed assets); Boehringer Ingelheim (separate LAI peptide formulation collaboration since Jan 2025, expanded July 2026); Celltrion (MOU for InnoBioLAMP antibody SC platform)",
-    "partner_ko": "삼성바이오에피스 / 에피스넥스랩(장기지속형 세마글루타이드 자산 전체 라이선스 + 두 번째 자산 옵션 + 비공개 자산 3개 추가에 대한 우선협상권); Boehringer Ingelheim(2025년 1월부터 별도의 LAI 펩타이드 제형 공동 개발, 2026년 7월 확대); 셀트리온(InnoBioLAMP 항체 SC 플랫폼 MOU)",
+    "partner": "Samsung Bioepis / Epis NexLab (full license on long-acting semaglutide asset GB-7001 + 2nd licensing option exercised Dec 2026 on an undisclosed metabolic-disease asset + first-negotiation rights on 3 more undisclosed assets); Boehringer Ingelheim (separate LAI peptide formulation collaboration since Jan 2025, expanded July 2026); Celltrion (MOU for InnoBioLAMP antibody SC platform)",
+    "partner_ko": "삼성바이오에피스 / 에피스넥스랩(장기지속형 세마글루타이드 자산 GB-7001 전체 라이선스 + 2026년 12월 행사된 비공개 대사질환 자산에 대한 두 번째 기술이전 옵션 + 비공개 자산 3개 추가에 대한 우선협상권); Boehringer Ingelheim(2025년 1월부터 별도의 LAI 펩타이드 제형 공동 개발, 2026년 7월 확대); 셀트리온(InnoBioLAMP 항체 SC 플랫폼 MOU)",
     "data_point": "InnoLAMP: <5% initial drug burst in first 24h; serum concentrations maintained beyond 28 days in rodent models, shown for the licensed semaglutide asset (GB-7001) and, per the ADA 2026 dual/triple-agonist dataset, for CagriSema (amylin/GLP-1), tirzepatide, and retatrutide, each loaded near its full per-dose payload (CagriSema ~9.6mg, tirzepatide 15mg, retatrutide 12mg)",
     "data_point_ko": "InnoLAMP: 첫 24시간 초기 약물 방출(burst) 5% 미만; 설치류 모델에서 라이선스된 세마글루타이드 자산(GB-7001)과, ADA 2026 이중/삼중 작용제 데이터셋에 따른 카그리세마(아밀린/GLP-1), 터제파타이드, 레타트루타이드에서 혈중 농도가 28일 이상 유지됐으며, 각각 최대 용량에 가깝게 탑재됐다(카그리세마 약 9.6mg, 터제파타이드 15mg, 레타트루타이드 12mg)",
-    "last_updated": "2026-10-19",
-    "last_checked": "2026-12-07"
+    "last_updated": "2026-12-07",
+    "last_checked": "2026-12-10"
   },
   "finding_history": [
     {
@@ -288,6 +288,22 @@
       },
       "confidence": "confirmed",
       "verification_note": "Found via this run's Track A breadth-first query of the InnoLAMP platform alias; announced 2026-10-19, predating this run's freshness window (window_start 2026-10-23), so this is a discovered-late item, not headline news. Not counted toward molecule_class -- the candidate under evaluation is undisclosed and UBT251 itself was not confirmed as the specific asset."
+    },
+    {
+      "id": "f-2026-12-07-001",
+      "date": "2026-12-07",
+      "type": "deal_partnership",
+      "molecules": [],
+      "summary": "G2GBio announced that Samsung Bioepis exercised its second and final licensing option under the March 2026 research-collaboration-and-license agreement with G2GBio and Epis NexLab, covering an undisclosed InnoLAMP-based long-acting therapeutic for metabolic disease. The first option, exercised at signing, covered the long-acting semaglutide candidate now tracked as GB-7001; the identity of this second asset was not disclosed by either company.",
+      "summary_ko": "지투지바이오(G2GBio)가 2026년 3월 체결된 지투지바이오·에피스넥스랩과 삼성바이오에피스 간 공동연구 및 라이선스 계약에 따라 삼성바이오에피스가 두 번째이자 마지막 기술이전 옵션을 행사했다고 발표했다. InnoLAMP 기반의 대사질환 치료용 장기지속형 치료제이며 구체적 물질은 공개되지 않았다. 계약 체결 시 행사된 첫 번째 옵션은 현재 GB-7001로 추적 중인 장기지속형 세마글루타이드 후보물질이었으며, 이번 두 번째 자산의 정체는 양사 모두 공개하지 않았다.",
+      "source": {
+        "name": "Money Today thebio, corroborated by Dailypharm and Bizwatch",
+        "publication": "Money Today",
+        "url": "https://www.mt.co.kr/en/thebio/2026/12/07/2026120709462642085",
+        "tier": 2
+      },
+      "confidence": "confirmed",
+      "verification_note": "Found via this run's Track A breadth-first query of the G2GBio alias; corroborated with a Korean-language search (dailypharm.com/user/news/345431, news.bizwatch.co.kr/article/healthcare/2026/12/07/0009). Not counted toward molecule_class -- the asset covered by this second option was not named by either company."
     }
   ]
 }
