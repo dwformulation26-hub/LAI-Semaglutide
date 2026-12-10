@@ -64,7 +64,7 @@
     "data_point": "InnoLAMP: <5% initial drug burst in first 24h; serum concentrations maintained beyond 28 days in rodent models, shown for the licensed semaglutide asset (GB-7001) and, per the ADA 2026 dual/triple-agonist dataset, for CagriSema (amylin/GLP-1), tirzepatide, and retatrutide, each loaded near its full per-dose payload (CagriSema ~9.6mg, tirzepatide 15mg, retatrutide 12mg)",
     "data_point_ko": "InnoLAMP: 첫 24시간 초기 약물 방출(burst) 5% 미만; 설치류 모델에서 라이선스된 세마글루타이드 자산(GB-7001)과, ADA 2026 이중/삼중 작용제 데이터셋에 따른 카그리세마(아밀린/GLP-1), 터제파타이드, 레타트루타이드에서 혈중 농도가 28일 이상 유지됐으며, 각각 최대 용량에 가깝게 탑재됐다(카그리세마 약 9.6mg, 터제파타이드 15mg, 레타트루타이드 12mg)",
     "last_updated": "2026-12-07",
-    "last_checked": "2026-12-10"
+    "last_checked": "2026-12-11"
   },
   "finding_history": [
     {
@@ -304,6 +304,24 @@
       },
       "confidence": "confirmed",
       "verification_note": "Found via this run's Track A breadth-first query of the G2GBio alias; corroborated with a Korean-language search (dailypharm.com/user/news/345431, news.bizwatch.co.kr/article/healthcare/2026/12/07/0009). Not counted toward molecule_class -- the asset covered by this second option was not named by either company."
+    },
+    {
+      "id": "f-2026-08-09-001",
+      "date": "2026-08-09",
+      "type": "regulatory",
+      "molecules": [
+        "semaglutide"
+      ],
+      "summary": "G2GBio said it plans to submit a clinical-trial application for its once-monthly GLP-1-based obesity drug (GB-7001) in the first half of 2027, and that it is developing the manufacturing process; this is a stated plan, not a filing. A separate, unverified report gives a conflicting second-half-2026 IND-filing target for the same program.",
+      "summary_ko": "지투지바이오(G2GBio)는 월 1회 GLP-1 기반 비만치료제(GB-7001)에 대한 임상시험계획(IND) 신청을 2027년 상반기(H1)에 할 계획이며, 제조공정을 개발 중이라고 밝혔다 -- 이는 신청 계획이며 실제 신청은 아니다. 별도의 검증되지 않은 보도는 동일 프로그램에 대해 2026년 하반기(H2) IND 제출 목표를 상충되게 제시했다.",
+      "source": {
+        "name": "Edaily",
+        "publication": "Edaily",
+        "url": "https://en.edaily.co.kr/news/eda202608095016",
+        "tier": 2
+      },
+      "confidence": "unverified",
+      "verification_note": "Found via this run's Track A breadth-first query of the GB-7001 alias (search snippet summary citing multiple outlets); announced 2026-08-09, predating this run's freshness window, so this is a discovered-late item, not headline news. Single Tier 2 source read via WebFetch; a second outlet's conflicting H2 2026 timeline claim (seen only in an aggregated search summary, not independently fetched) is noted but not independently confirmed, so confidence stays unverified. Forward-looking filing plan, not a state change -- does not advance stage_label."
     }
   ]
 }
