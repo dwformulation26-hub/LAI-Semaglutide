@@ -3,8 +3,8 @@
     "initial_seed": "2026-09-02T00:00:00Z",
     "initial_discovery_test": "2026-09-02T00:00:00Z",
     "daily_scan": "2026-12-11T06:07:39+09:00",
-    "weekly_sweep": "2026-12-06T09:24:19+09:00",
-    "qc_tier2": "2026-12-06T09:24:19+09:00",
+    "weekly_sweep": "2026-12-13T09:09:16+09:00",
+    "qc_tier2": "2026-12-13T09:09:16+09:00",
     "qc_tier3": null,
     "baseline_class_sweep": "2026-09-11T06:40:00Z"
   },
@@ -24,35 +24,34 @@
     "weekly_sweep": {
       "source_categories_checked": 8,
       "source_categories_total": 8,
-      "notes": "Sunday-only Track A pass (admin rule, 2026-09-29): all 18 umbrellas with stage_label 'Approved / marketed' and molecule_class exactly ['non_incretin'] queried on their single most distinctive alias (Lupron Depot, Aristada, Vivitrol, Skytrofa, Zoladex, Brixadi, Oczyesa/CAM2029, Camcevi, Sublocade, Decapeptyl, Somatuline, Invega Hafyera, Sandostatin LAR, Sogroya, Abilify Asimtufii, Leupone/Lupone, Uzedy, Eligard), each umbrella's freshness window starting at its own last_checked (2026-11-29). Two real-but-late findings surfaced (both older than their record's own freshness window, logged under their actual event dates per the append-only/discovered-late rule rather than as this week's headlines): novo-nordisk-sogroya f-2026-12-06-001 -- FDA approved once-weekly Sogroya for Turner-syndrome growth failure (2026-11-20, corroborated by Healio/Pharmacy Times/Contemporary Pediatrics); astrazeneca-zoladex f-2026-12-06-001 -- Australia's TGA approved an expanded indication for the 10.8mg/12-week Zoladex implant covering ER-positive breast cancer (AusPAR finalized 2026-09-25, Tier 1 TGA source), distinct from the already-logged PBS-reimbursement-seeking note. The other 16 umbrellas resolved only to material already captured in current_status/finding_history; all 18 stamped checked 2026-12-06. Track B2 class- and code-aware structural sweep (~30 queries): per-molecule clinicaltrials.gov once-monthly queries (semaglutide/tirzepatide/retatrutide/amylin -- still only weekly/daily trials, consistent with the 2026-09-14 gap-test finding); per-molecule Google Patents/depot queries surfaced Peptron's own EP4635483A1 (SmartDepot GLP-1 RA microsphere application, priority 2022-12-16, published 2025-10-22), whose Example 10 discloses rat PK data for a tirzepatide microsphere (PT404) distinct from PT403's semaglutide/Lilly work -- logged on peptron-pt403 as f-2026-12-06-002 under its priority date, adding tirzepatide to molecule_class with a new molecule_stages entry (Preclinical) and 'PT404' as an alias; no comparable depot filing tied to a named entity surfaced for retatrutide/amylin. Rotation list (all 5 rows): pt404 (superseded by the EP4635483A1 finding above), lilly-camurus (same June 1, 2026 amylin-option-exercise deal already on file), biote-cn121154792a (patent itself not resurfaced; only unrelated tirzepatide background), ct-g32 (same early-Nov 2026 TIDES Europe preclinical data and Feb 2027 IND-filing target already on file -- dosing interval still undisclosed, stays watch-only per the ct-g32 rule), abbv-295 (reconfirmed via this run's B3 recheck, no new dated event). All 13 Sunday-only rows (S1-S9 plus site:clinicaltrials.gov molecule rows S10-S13) and the ADA/EASD/ObesityWeek abstract, KIPRIS, KOSDAQ 기술특례상장, university tech-transfer and VC/deal sweeps reconfirmed only already-tracked material or out-of-scope items (Adipo Therapeutics' Notch-inhibitor adipocyte nanoparticle -- not a dosing-interval LAI claim, not queued) -- no new candidate this run. Code harvest surfaced no new unresolved codes. Track B3 weekly deep pass re-searched the 11 candidates due this week (6 ready_for_promotion, 2 near_bar pending, 3 remaining pending; the 10 watch/stalled candidates are not due again until the next every-4th-sweep cycle, last full check 2026-11-29): one escalation -- SN BioScience (cand-2026-11-08-001) cleared second_dated_event on a Dec 1, 2026 mt.co.kr report that it filed a preliminary KOSDAQ listing review application, a second dated event beyond the Oct 2, 2026 tech-assessment-pass announcement; all four promotion-bar conditions now cleared, escalated to ready_for_promotion. The other 10 found only already-documented material, no new dated events, no status changes. No new stalls this run (the two CSPC merge-case pending candidates remain pending by override; the two near_bar pending candidates remain on the established near_bar exception). PROCESS NOTE: two direct WebFetch calls succeeded this run on hosts mis-recorded as 'blocked' from unrelated prior pages (patents.google.com, mt.co.kr) -- corrected in source_health below.",
+      "notes": "Sunday-only Track A pass (admin rule, 2026-09-29): all 18 umbrellas with stage_label 'Approved / marketed' and molecule_class exactly ['non_incretin'] queried on their single most distinctive alias (Lupron Depot, Aristada, Vivitrol, Skytrofa, Zoladex, Brixadi, CAM2029/Oczyesa, Camcevi, Sublocade, Decapeptyl, Somatuline, Invega Hafyera, Sandostatin LAR, Sogroya, Abilify Asimtufii, Leupone, Uzedy, Eligard), each umbrella's freshness window starting at its own last_checked (2026-12-06). No new, in-window finding surfaced. The only candidate item seen -- a Vidal.fr report (published 2026-07-16, predating the window) that Zoladex loses French reimbursement/collectivity status effective 2026-12-15 -- was confirmed via direct WebFetch to predate this record's own freshness window and was already superseded by precedent (reimbursement-type items are logged on this record per f-2026-07-16-002/f-2026-08-19-001), so it was not re-logged as a duplicate of material already implicitly covered by the record's existing PBS-reimbursement finding history. All 18 stamped checked 2026-12-13. Track B2 class- and code-aware structural sweep (~30 queries): per-molecule clinicaltrials.gov once-monthly queries (semaglutide/tirzepatide/retatrutide/amylin -- still only weekly/daily trials, consistent with the 2026-09-14 gap-test finding); per-molecule Google Patents/depot queries resurfaced Mapi Pharma's own semaglutide depot patent family (US11865213B2 and continuations, already on file) and G2GBio's semaglutide microsphere patent (CA3167978, priority 2020-02-14, same family as the already-logged f-2026-05-18-001); no new depot filing tied to an untracked entity surfaced for tirzepatide/retatrutide/amylin. Rotation list (all 5 rows): abbv-295, pt404, lilly-camurus, biote-cn121154792a, ct-g32 -- all five reconfirmed only already-documented material (AbbVie/Gubra Phase 1 EASD data and planned Phase 2; Peptron's Sept 28, 2026 Korean tirzepatide-formulation patent and the related Lilly MTA-scope ambiguity, both already on file; the June 2026 Lilly/Camurus amylin-option deal; Beijing Biote's CN121154792A tirzepatide in-situ-gel patent, not resurfaced itself; Celltrion's CT-G32/SCO-940 quadruple-agonist preclinical data and Feb 2027 IND-filing target, dosing interval still undisclosed, stays watch-only). All 13 Sunday-only watchlist rows (S1-S9 plus site:clinicaltrials.gov molecule rows S10-S13) and the ADA/EASD abstract, KIPRIS, KOSDAQ 기술특례상장, university tech-transfer and VC/deal sweeps reconfirmed only already-tracked material (Alveus, Prolynx Series A rounds already logged as candidates) or out-of-scope/decoy items (Anodyne Nanotech's weekly GLP-1 microneedle patch) -- no new candidate this run. Code harvest surfaced no new unresolved codes. Track B3 weekly deep pass re-searched the 11 candidates due this week (7 ready_for_promotion, 2 near_bar pending, 2 CSPC merge-case pending; the 10 watch/stalled candidates are not due again until the next every-4th-sweep cycle, last full check 2026-11-29, due again around 2026-12-27): no escalations, no status changes -- all 11 reconfirmed only already-documented material, no new dated event for any. No new stalls this run (the two CSPC merge-case pending candidates remain pending by override; the two near_bar pending candidates remain on the established near_bar exception).",
       "track_a_sunday_only": {
         "umbrellas_checked": 18,
-        "findings": 2
+        "findings": 0
       }
     },
     "qc_tier2": {
       "findings_sampled": 7,
-      "findings_total": 211,
-      "match": 5,
+      "findings_total": 213,
+      "match": 7,
       "mismatch": 0,
-      "unreachable": 2,
-      "class_coverage": "Sample included at least one record from each of tirzepatide (inventagelab-ivl3021), retatrutide (samsung-bioepis-g2gbio-gb7001) and amylin (ascletis-asc30) as required; also sampled semaglutide-sibling/other_incretin (proteina-prt1309) and non_incretin records (bostal-b2227, janssen-invega) plus a company deal-partnership finding (daewoong-tionlab-quject) for spread. Re-verified against fresh sources: Ascletis's Jul 27, 2026 ASC37 primate half-life data (f-2026-07-27-001, ~17 days vs retatrutide's 2.5 days -- held); G2GBio's Oct 19, 2026 UBT material-transfer/InnoLAMP-evaluation deal (f-2026-10-19-001 -- held, though which UBT compound is being evaluated remains undisclosed per the source itself, consistent with the finding's own hedging); Bostal's Jul 23, 2026 NCT07722728 B2227-vs-Vraylar trial registration (f-2026-07-23-001 -- held); Proteina's Oct 29, 2026 PRT-1309 patent-filing disclosure (f-2026-10-29-001 -- held, though no independent source names a patent number); Daewoong/TionLab's Dec 2024 four-party semaglutide joint-development agreement (f-2024-12-12-001 -- held). Two items could not be independently re-confirmed this run and are logged as unreachable rather than mismatches: InventageLab's Jun 2026 ADA share-price-reaction finding (f-2026-06-09-002, a historical market_reaction-type finding -- the underlying ADA 2026 IVL3021/IVL3024 poster presentation itself was reconfirmed, but the specific 11.1% share-move figure could not be re-sourced this run) and J&J's Q2 2026 Invega-franchise $1.02B/2.3% figure (f-2026-07-15-002 -- J&J's own Q2 2026 company-wide results were reconfirmed, but the Invega product-line breakout was not extractable from the PDF or surfaced in search this run). molecule_class vs molecule_evidence re-checked on the two multi-molecule records in the sample (inventagelab-ivl3021, samsung-bioepis-g2gbio-gb7001) plus the newly-dual-class peptron-pt403 (written this run): all three consistent with their molecule_evidence text, and each record's molecule_stages keys match molecule_class exactly; no mismatch to record.",
-      "dedup_sweep": "completed -- rebuilt the full normalized alias table (umbrellas + all unresolved candidates' detected_aliases, case/hyphen/space-normalized) via a small Python script. All cross-owner collisions are the same legitimate same-parent-company multi-asset umbrellas or already-resolved promoted-candidate self-matches already on file (AbbVie, Alkermes, Anxo, Ascendis Pharma, AstraZeneca, BioCorRx, Bostal, Camurus incl. Braeburn-Camurus-Brixadi, CSPC, GSK/Felcorekibart, Huahaikang, Indivior/Tolmar's shared 'Atrigel' alias, InventageLab, Ipsen, Mapi Pharma, Nanexa, Novo Nordisk, Peptron, QL Biopharm) plus the already-flagged merge cases (cand-2026-09-02-007 and cand-2026-09-13-002 vs cspc-syh2082). No new alias collisions and no new candidates this run."
+      "unreachable": 0,
+      "class_coverage": "Sample included at least one record from each of tirzepatide (owlbio-kyungdong-xtina), retatrutide (samsung-bioepis-g2gbio-gb7001) and amylin (lilly-eloralintide) as required; also sampled semaglutide (vivani-npm139, daewoong-tionlab-quject) and non_incretin records (alkermes-aristada, anxo-ax251) for spread. Re-verified against fresh sources, all held: Kyungdong/Aul Bio's Sept 2, 2026 AUL009 Phase 1 IND filing with MFDS (f-2026-09-02-001 -- held, re-fetched kpanews.co.kr directly, confirms semaglutide microsphere and once-monthly goal); G2GBio's Oct 19, 2026 UBT material-transfer/InnoLAMP-evaluation deal (f-2026-10-19-001 -- held, re-fetched dailypharm.com directly, confirms the 12-month term and that the candidate's identity including whether it is UBT251 remains undisclosed, matching the finding's own hedging); Lilly's Nov 6, 2025 eloralintide Phase 2 ObesityWeek/Lancet readout (f-2025-11-06-001 -- held, 263 participants and 9.5-20.1% vs 0.4% placebo confirmed via search after lilly.gcs-web.com returned HTTP 403 on direct fetch); Vivani's Nov 12, 2026 NPM-139 SLIM-1 topline vs Wegovy (f-2026-11-12-001 -- held, 0/10 vs 5/10 treatment-related AEs and ~16-day vs ~2.4-day peak-concentration timing both confirmed); Daewoong/TionLab's Nov 19, 2026 TION-L002 Phase 1 IND approval (f-2026-11-19-001 -- held, confirmed as the program's first named development code); Alkermes/Aristada's mid-2026 no-generic-approved status (f-2026-06-11-001 -- held; source remains Tier 3 drugs.com, re-confirmed unchanged, still logged as background color rather than a confirmed claim); Anxo's NCT07484204 AX251 Phase 1 cariprazine-depot registration (f-2026-03-20-001 -- held, confirmed via search after a direct clinicaltrials.gov fetch returned only the generic site shell, consistent with this host's 'search_only' status). molecule_class vs molecule_evidence re-checked on the two multi-molecule records in the sample (owlbio-kyungdong-xtina, samsung-bioepis-g2gbio-gb7001): both consistent with their molecule_evidence text, and each record's molecule_stages keys match molecule_class exactly; no mismatch to record.",
+      "dedup_sweep": "completed -- rebuilt the full normalized alias table (umbrellas + all unresolved and resolved candidates' detected_aliases, case/hyphen/space-normalized) via a small Python script; 426 aliases checked. All 50 cross-owner normalized collisions found are either the same legitimate same-parent-company multi-asset umbrellas (Alkermes, Ascendis Pharma, Camurus incl. Braeburn-Camurus-Brixadi, Inventagelab, Ipsen, Novo Nordisk, Peptron), already-resolved promoted-candidate self-matches (Anxo, BioCorRx, Bostal, GSK/Felcorekibart, Huahaikang, Nanexa, QL Biopharm), a shared generic platform/company-name token across unrelated programs (Indivior/Tolmar's 'Atrigel'; AbbVie's parent-company name shared between abbvie-lupron and the unrelated ABBV-295 amylin candidate; AstraZeneca's parent-company name shared between astrazeneca-zoladex and the unrelated Cotadutide candidate, fuzzy_match score 0.15, not a merge case), or the already-flagged CSPC merge cases (cand-2026-09-02-007 and cand-2026-09-13-002, both vs cspc-syh2082, scores 0.58/0.6). No new alias collisions and no new candidates this run."
     },
     "candidate_follow_up": {
       "unresolved_total": 21,
-      "rechecked": 2,
+      "rechecked": 11,
       "escalated": 0,
       "stalled": 0,
       "aged": 21,
-      "notes": "Daily cheap pass, run after Track A and B1 per the skill's Track B3 section. Aged all 21 unresolved candidates (free date math, always runs). Re-searched the 2 near_bar pending candidates -- Precision Antibiotics (cand-2026-09-07-001) and HLB Pharmaceutical (cand-2026-10-04-001), one query each -- per the cheap pass's near_bar-first priority; both reconfirmed no new dated event, no status change, promotion_bar.evidence/evidence_ko appended, follow_up stamped 2026-12-11. No ready_for_promotion candidate was due (all last refreshed by Sunday's 2026-12-06 weekly deep pass, 5 days ago, under the 7-day threshold), so none were re-searched this run. Escalated 0 this run. Stall rule: no new stalls (the two CSPC merge-case pending candidates remain pending by override; the near_bar pending candidates remain on the established near_bar exception despite nominally qualifying -- 30+ days old, 3+ checks, no evidence appended since creation)."
+      "notes": "Weekly deep pass (after Track B2), per the skill's Track B3 section. Aged all 21 unresolved candidates (free date math, always runs). Worked the queue in priority order: 7 ready_for_promotion (Alveus Therapeutics, Korea BioNC+ProAptec, Prolynx, Samik Pharmaceutical, AbbVie/Gubra ABBV-295, Amgen MariTide, SN BioScience), 2 near_bar pending (Precision Antibiotics, HLB Pharmaceutical), 2 remaining pending CSPC merge cases (ZhongQi/SYHX2008, SYH9017) -- one query each. The 10 watch/stalled candidates were not due (last full check 2026-11-29, every-4th-sweep cadence, next due around 2026-12-27). All 11 reconfirmed only already-documented material; no new dated event for any, so no escalations and no status changes. promotion_bar.evidence/evidence_ko appended on all 11; follow_up stamped 2026-12-13 on all 11 (checks_run +1 each). Stall rule: no new stalls (the two CSPC merge-case pending candidates remain pending by override; the two near_bar pending candidates remain on the established near_bar exception despite nominally qualifying on date math alone)."
     }
   },
   "source_health": {
     "tipranks.com": {
       "last_success": null,
-      "status": "blocked",
-      "note": "EGRESS_BLOCKED on direct WebFetch this run (felcorekibart dosing follow-up)."
+      "status": "blocked"
     },
     "koreaherald.com": {
       "last_success": null,
@@ -129,9 +128,9 @@
       "status": "blocked"
     },
     "dailypharm.com": {
-      "last_success": "2026-10-22T06:09:25+09:00",
+      "last_success": "2026-12-13T09:09:16+09:00",
       "status": "ok",
-      "note": "Direct WebFetch succeeded this run (Dongkook CPHI Worldwide 2026 / Lorelin Depot recap) -- this host was already recorded as blocked and should not have been retried directly; flagging the process slip for the admin. Corrected to 'ok' since it worked rather than returning EGRESS_BLOCKED."
+      "note": "Direct WebFetch succeeded again this run (G2GBio/UBT material-transfer-deal article, QC Tier 2 re-verification of f-2026-10-19-001)."
     },
     "managedhealthcareexecutive.com": {
       "last_success": null,
@@ -233,7 +232,7 @@
     "clinicaltrials.gov": {
       "last_success": "2026-10-05T06:04:11+09:00",
       "status": "search_only",
-      "note": "Direct fetch blocked by network policy (gateway 403 on CONNECT); reached via domain-scoped search again this run (Track A/B1 trial-registration lookups, e.g. AX251 NCT07484204, B2227 NCT07722728)."
+      "note": "Direct fetch of a study page (NCT07484204) returned only the generic site shell with no record content this run, consistent with the gateway-403-on-CONNECT behavior already recorded; reached via domain-scoped search instead (AX251 NCT07484204 QC Tier 2 re-verification)."
     },
     "etoday.co.kr": {
       "last_success": "2026-10-04T09:03:46+09:00",
@@ -273,10 +272,6 @@
       "status": "blocked"
     },
     "barchart.com": {
-      "last_success": null,
-      "status": "blocked"
-    },
-    "tipranks.com": {
       "last_success": null,
       "status": "blocked"
     },
@@ -326,7 +321,7 @@
     "lilly.gcs-web.com": {
       "last_success": null,
       "status": "stale",
-      "note": "Direct WebFetch returned HTTP 503 this run (eloralintide QC verification) -- a transient server error, not EGRESS_BLOCKED, so not marked blocked; verified via search snippet instead."
+      "note": "Direct WebFetch returned HTTP 403 this run (eloralintide QC Tier 2 re-verification) -- a different transient error than the prior run's HTTP 503; still not EGRESS_BLOCKED, so left 'stale' rather than 'blocked'; verified via search instead."
     },
     "amgen.com": {
       "last_success": "2026-10-22T06:09:25+09:00",
@@ -362,6 +357,21 @@
       "last_success": "2026-11-26T06:08:30+09:00",
       "status": "ok",
       "note": "Direct WebFetch succeeded this run (Proteina PRT-1309 patent-filing article, f-2026-10-29-001 evidence); not previously on source_health."
+    },
+    "vidal.fr": {
+      "last_success": "2026-12-13T09:09:16+09:00",
+      "status": "ok",
+      "note": "Direct WebFetch succeeded this run (Zoladex French reimbursement-delisting article, confirmed published 2026-07-16, predates this week's freshness window)."
+    },
+    "kpanews.co.kr": {
+      "last_success": "2026-12-13T09:09:16+09:00",
+      "status": "ok",
+      "note": "Direct WebFetch succeeded this run (AUL009 Phase 1 IND filing article, QC Tier 2 re-verification of f-2026-09-02-001)."
+    },
+    "brevets-patents.ic.gc.ca": {
+      "last_success": null,
+      "status": "stale",
+      "note": "Direct WebFetch returned HTTP 429 (Too Many Requests) this run (CA3167978 G2GBio semaglutide-microsphere applicant lookup) -- a transient rate-limit error, not EGRESS_BLOCKED, so not marked blocked; applicant confirmed via search instead."
     }
   }
 }
