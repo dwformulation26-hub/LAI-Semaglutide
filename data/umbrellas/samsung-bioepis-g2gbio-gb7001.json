@@ -64,7 +64,7 @@
     "data_point": "InnoLAMP: <5% initial drug burst in first 24h; serum concentrations maintained beyond 28 days in rodent models, shown for the licensed semaglutide asset (GB-7001) and, per the ADA 2026 dual/triple-agonist dataset, for CagriSema (amylin/GLP-1), tirzepatide, and retatrutide, each loaded near its full per-dose payload (CagriSema ~9.6mg, tirzepatide 15mg, retatrutide 12mg)",
     "data_point_ko": "InnoLAMP: 첫 24시간 초기 약물 방출(burst) 5% 미만; 설치류 모델에서 라이선스된 세마글루타이드 자산(GB-7001)과, ADA 2026 이중/삼중 작용제 데이터셋에 따른 카그리세마(아밀린/GLP-1), 터제파타이드, 레타트루타이드에서 혈중 농도가 28일 이상 유지됐으며, 각각 최대 용량에 가깝게 탑재됐다(카그리세마 약 9.6mg, 터제파타이드 15mg, 레타트루타이드 12mg)",
     "last_updated": "2026-12-07",
-    "last_checked": "2026-12-14"
+    "last_checked": "2026-12-15"
   },
   "finding_history": [
     {
@@ -322,6 +322,40 @@
       },
       "confidence": "unverified",
       "verification_note": "Found via this run's Track A breadth-first query of the GB-7001 alias (search snippet summary citing multiple outlets); announced 2026-08-09, predating this run's freshness window, so this is a discovered-late item, not headline news. Single Tier 2 source read via WebFetch; a second outlet's conflicting H2 2026 timeline claim (seen only in an aggregated search summary, not independently fetched) is noted but not independently confirmed, so confidence stays unverified. Forward-looking filing plan, not a state change -- does not advance stage_label."
+    },
+    {
+      "id": "f-2026-04-21-001",
+      "date": "2026-04-21",
+      "type": "trial_data_readout",
+      "molecules": [
+        "semaglutide"
+      ],
+      "summary": "In an April 21, 2026 interview, G2GBio's CEO said the company is developing both a 1-month (GB-7001) and a 3-month (GB-7003) semaglutide InnoLAMP formulation in parallel, reporting that GB-7001 achieved a peak-to-trough ratio of 1.3 -- versus 1.8 for once-weekly Ozempic/Wegovy -- based on minipig PK data at 25% and 35% drug content, rodent PK at 45% drug content, a clinical PK simulation, and an undisclosed human pilot study.",
+      "summary_ko": "지투지바이오 대표는 2026년 4월 21일 인터뷰에서 1개월 제형(GB-7001)과 3개월 제형(GB-7003)의 세마글루타이드 InnoLAMP 제형을 병행 개발 중이라고 밝혔다. GB-7001은 약물 함량 25%와 35%의 미니피그 PK 데이터, 45% 설치류 PK 데이터, 임상 PK 시뮬레이션, 비공개 인체 파일럿 시험을 근거로 피크 대 트러프 비율(Peak-to-Trough) 1.3을 달성했다고 보고했다 -- 이는 주 1회 투여 오젬픽·위고비의 1.8보다 낮은 수치다.",
+      "source": {
+        "name": "Money Today (머니투데이)",
+        "publication": "Money Today",
+        "url": "https://www.mt.co.kr/article/2026042110551044753",
+        "tier": 2
+      },
+      "confidence": "confirmed",
+      "verification_note": "Found via this run's Track A breadth-first query of the G2GBio/InnoLAMP alias; read directly via WebFetch of mt.co.kr (source_health: ok). GB-7003 as the 3-month sibling code to GB-7001 is independently corroborated by news.bizwatch.co.kr/article/healthcare/2025/07/31/0022 and biospectator.com/news/view/25917 (2025-07-31, predating this finding's own event date). Event dated 2026-04-21, well before this run's freshness window (window_start 2026-12-14T06:07:46+09:00), so this is a discovered-late item, not headline news. Proposes 'GB-7003' as a new alias for the admin to add to this record."
+    },
+    {
+      "id": "f-2026-04-21-002",
+      "date": "2026-04-21",
+      "type": "trial_data_readout",
+      "molecules": [],
+      "summary": "The same April 21, 2026 interview disclosed a previously untracked G2GBio brexpiprazole long-acting injectable program for schizophrenia, still preclinical: a 1-month formulation (GB-5021, 45% drug load) showing peak concentration at day 14 and sustained release through day 56, and a 3-month formulation (GB-5023, 65% drug load) showing peak concentration at day 28 and sustained release through day 112, both using the InnoLAMP platform with initial burst release below the company's reference level. Data were presented at the International Schizophrenia Research conference; the company described global partnership talks as ongoing without naming a partner.",
+      "summary_ko": "같은 2026년 4월 21일 인터뷰에서 지투지바이오는 그동안 추적되지 않은 조현병 치료용 브렉스피프라졸 장기지속형 주사제 프로그램을 공개했다. 아직 전임상 단계로, 1개월 제형(GB-5021, 약물 함량 45%)은 14일째 최고 혈중농도(Cmax)에 도달해 56일까지 지속 방출됐고, 3개월 제형(GB-5023, 약물 함량 65%)은 28일째 Cmax에 도달해 112일까지 지속 방출됐다. 두 제형 모두 InnoLAMP 플랫폼을 적용했으며 초기 과다 방출(burst)은 회사의 기준치보다 낮았다. 데이터는 International Schizophrenia Research 학회에서 발표됐으며, 회사는 파트너사를 밝히지 않은 채 글로벌 파트너십 협의가 진행 중이라고 설명했다.",
+      "source": {
+        "name": "Money Today (머니투데이)",
+        "publication": "Money Today",
+        "url": "https://www.mt.co.kr/article/2026042110551044753",
+        "tier": 2
+      },
+      "confidence": "unverified",
+      "verification_note": "Found via this run's Track A breadth-first query of the G2GBio/InnoLAMP alias (same mt.co.kr article as f-2026-04-21-001); a previously untracked program under the already-tracked G2GBio umbrella, logged here per the candidate pipeline's step 3 rather than queued as a candidate. Single Tier 2 source (mt.co.kr), so confidence stays unverified. Brexpiprazole is not one of this record's tracked molecule classes (semaglutide/tirzepatide/retatrutide/amylin), so molecules is empty and molecule_class/molecule_evidence are left unchanged -- a single source does not meet the confirmation bar needed to add a new molecule class, and brexpiprazole would map to non_incretin regardless. Event dated 2026-04-21, well before this run's freshness window, so this is a discovered-late item, not headline news. Proposes 'GB-5021', 'GB-5023' and 'brexpiprazole' as new aliases for the admin to add to this record."
     }
   ]
 }
