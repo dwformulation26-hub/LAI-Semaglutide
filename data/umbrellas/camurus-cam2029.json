@@ -17,8 +17,8 @@
     "octreotide FluidCrystal depot"
   ],
   "current_status": {
-    "stage": "Approved & commercially launched in EU (as Oczyesa, first launched Germany Nov 2025) and UK; US NDA under second FDA review after two manufacturing/cGMP-related Complete Response Letters (CRLs) — second resubmission accepted Jul 17, 2026, PDUFA target action date Dec 18, 2026",
-    "stage_ko": "EU(Oczyesa로 2025년 11월 독일에서 첫 출시)와 영국에서 승인 및 상업 출시됐다. 미국 NDA는 제조/cGMP 관련 보완요구서한(CRL) 2건 이후 FDA의 두 번째 재심사를 받고 있다. 두 번째 재제출은 2026년 7월 17일 접수됐으며 PDUFA 목표일은 2026년 12월 18일이다.",
+    "stage": "Approved & commercially launched in EU (as Oczyesa, first launched Germany Nov 2025) and UK; US NDA received a third manufacturing/cGMP-related Complete Response Letter (CRL) on Dec 19, 2026 -- Camurus plans a near-term resubmission on a new US-based manufacturer, no new PDUFA date set yet",
+    "stage_ko": "EU(Oczyesa로 2025년 11월 독일에서 첫 출시)와 영국에서 승인 및 상업 출시됐다. 미국 NDA는 2026년 12월 19일 제조/cGMP 관련 세 번째 보완요구서한(CRL)을 받았다. Camurus는 새로운 미국 기반 제조사를 적용한 재제출을 조만간 계획하고 있으며, 아직 새 PDUFA 목표일은 지정되지 않았다.",
     "stage_label": "Approved / marketed",
     "stage_evidence": "Approved and commercially launched in EU/UK as Oczyesa; a separate US NDA under second FDA review doesn't change the primary approval status.",
     "stage_evidence_ko": "EU/영국에서 Oczyesa로 승인 및 상업 출시됐다. FDA 재심사 중인 별도의 미국 NDA는 주요 승인 상태에 영향을 주지 않는다.",
@@ -30,10 +30,10 @@
     "dosing_target": "Once-monthly self-administered subcutaneous depot via prefilled FluidCrystal autoinjector pen",
     "dosing_target_ko": "사전충전형 FluidCrystal 자동주사 펜을 통한 월 1회 자가 투여 피하 데포",
     "partner": null,
-    "data_point": "US FDA CRL #2 issued Jun 10, 2026 (manufacturing/facility-related, explicitly not efficacy/safety); resubmission accepted for review Jul 17, 2026 with PDUFA target action date of Dec 18, 2026",
-    "data_point_ko": "미국 FDA 두 번째 CRL(CRL #2) 2026년 6월 10일 발행(제조/시설 관련, 유효성/안전성 문제는 아니라고 명시). 재제출은 2026년 7월 17일 심사 접수됐으며 PDUFA 목표일은 2026년 12월 18일이다.",
-    "last_updated": "2026-07-17",
-    "last_checked": "2026-12-13"
+    "data_point": "US FDA CRL #3 issued Dec 19, 2026, against the June 2026 resubmission -- cites outstanding inspection observations at the European contract manufacturer (FDA says may not be specific to CAM2029); explicitly not an efficacy/safety/quality concern. Amendments filed Nov 30 and Dec 2, 2026 switching to a US-based manufacturer and adding bioequivalence data were not reviewed in this cycle",
+    "data_point_ko": "미국 FDA는 2026년 6월 재제출에 대해 2026년 12월 19일 세 번째 CRL(CRL #3)을 발행했다. 유럽 위탁제조사의 미해결 실사 지적사항을 사유로 들었으며(FDA는 CAM2029에 국한된 문제가 아닐 수 있다고 밝힘), 유효성/안전성/품질 문제는 명시적으로 아니라고 했다. 미국 기반 제조사로 전환하고 생물학적동등성 데이터를 추가한 2026년 11월 30일 및 12월 2일자 보완서는 이번 심사 주기에 반영되지 않았다.",
+    "last_updated": "2026-12-19",
+    "last_checked": "2026-12-20"
   },
   "finding_history": [
     {
@@ -155,6 +155,21 @@
       },
       "confidence": "confirmed",
       "verification_note": "Found via this run's Track B2 rotation-list query (key: lilly-camurus). Event dated 2026-06-01, well before this record's Sunday-only freshness window (last_checked 2026-09-28), so it is a real but late-discovered item, not a headline finding. Logged here (Camurus's wholly-owned asset record) rather than on braeburn-camurus-brixadi since the deal concerns the shared FluidCrystal platform/company, not the Brixadi buprenorphine asset specifically. Camurus does not itself formulate an amylin agonist, so molecule_class is unchanged."
+    },
+    {
+      "id": "f-2026-12-19-001",
+      "date": "2026-12-19",
+      "type": "regulatory",
+      "summary": "FDA issues a third Complete Response Letter for the CAM2029/Oclaiz NDA in acromegaly, concerning the application as resubmitted in June 2026. The CRL cites outstanding inspection observations at the European contract manufacturer, which the FDA says may not be specific to CAM2029, and explicitly does not raise concerns about clinical efficacy, safety or quality. Amendments Camurus filed Nov 30 and Dec 2, 2026 -- switching to a US-based manufacturer and adding bioequivalence data -- were not reviewed in this cycle; Camurus plans to submit an updated application shortly, and no new PDUFA date has been set. The EU/UK approval as Oczyesa is unaffected.",
+      "summary_ko": "FDA는 말단비대증 대상 CAM2029/Oclaiz NDA에 세 번째 보완요구서한(CRL)을 발행했다. 이는 2026년 6월 재제출된 신청에 대한 것으로, 유럽 위탁제조사의 미해결 실사 지적사항을 사유로 들었으며 FDA는 이것이 CAM2029에 국한된 문제가 아닐 수 있다고 밝혔다. 임상 유효성, 안전성 또는 품질에 대한 우려는 명시적으로 제기되지 않았다. Camurus가 2026년 11월 30일과 12월 2일 제출한 보완서(미국 기반 제조사로 전환하고 생물학적동등성 데이터를 추가)는 이번 심사 주기에서 검토되지 않았다. Camurus는 업데이트된 신청을 조만간 제출할 계획이며, 새 PDUFA 목표일은 아직 지정되지 않았다. Oczyesa로서의 EU/영국 승인에는 영향이 없다.",
+      "source": {
+        "name": "Camurus provides new regulatory update on CAM2029 in acromegaly in the US",
+        "publication": "Camurus (company IR)",
+        "url": "https://www.camurus.com/media/press-releases/2026/camurus-provides-new-regulatory-update-on-cam2029-in-acromegaly-in-the-us/",
+        "tier": 1
+      },
+      "confidence": "confirmed",
+      "verification_note": "Found via this run's Sunday-only Track A query on the distinctive alias 'Oczyesa'; confirmed directly via WebFetch of the cited Camurus press release (announced 00:20 CET Dec 19, 2026)."
     }
   ]
 }
