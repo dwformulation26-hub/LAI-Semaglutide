@@ -18,11 +18,11 @@
     "PT404"
   ],
   "current_status": {
-    "stage": "Phase 1 IND cleared by Korea's MFDS (announced Nov 19, 2026); first-subject dosing targeted for December 2026, not yet begun. Non-exclusive research collaboration with Eli Lilly ongoing.",
-    "stage_ko": "식약처로부터 임상 1상 IND 승인(2026년 11월 19일 발표), 2026년 12월 첫 대상자 투여를 목표로 하고 있으나 아직 시작되지 않았다. Eli Lilly와의 비독점 연구 협력은 진행 중이다.",
-    "stage_label": "IND filed",
-    "stage_evidence": "MFDS cleared the Phase 1 IND (announced Nov 19, 2026), but dosing of the first subject has not yet begun (targeted for December 2026) -- per the stage-scoring rule, this stays IND filed until dosing actually starts.",
-    "stage_evidence_ko": "식약처가 임상 1상 IND를 승인했다고 밝혔다(2026년 11월 19일 발표). 첫 대상자 투여는 아직 시작되지 않았다(2026년 12월 목표). 단계 평가 규칙에 따라 실제 투여가 시작되기 전까지는 IND filed 단계를 유지한다.",
+    "stage": "Phase 1 trial underway: dosing of the first subject began Dec 23, 2026 at Chungnam National University Hospital (22 healthy adults, 3 dose cohorts, single subcutaneous dose each, primary endpoint safety/tolerability). Non-exclusive research collaboration with Eli Lilly ongoing.",
+    "stage_ko": "임상 1상 진행 중: 2026년 12월 23일 충남대학교병원에서 첫 대상자 투여가 시작됐다(건강한 성인 22명, 3개 용량군, 피하 단회 투여, 1차 평가지표는 안전성·내약성). Eli Lilly와의 비독점 연구 협력은 진행 중이다.",
+    "stage_label": "Phase 1",
+    "stage_evidence": "First subject dosed Dec 23, 2026 per multiple independently bylined Korean outlets (Asia Business Daily, eToday, ETNews, BioSpectator) -- per the stage-scoring rule, dosing having actually started (not just IND clearance) moves this to Phase 1.",
+    "stage_evidence_ko": "2026년 12월 23일 첫 대상자 투여가 시작됐다고 여러 독립 바이라인을 갖춘 한국 매체(아시아경제, 이투데이, 전자신문, 바이오스펙테이터)가 보도했다. 단계 평가 규칙에 따라 IND 승인뿐 아니라 실제 투여가 시작되었으므로 임상 1상으로 이동한다.",
     "molecule_class": [
       "semaglutide",
       "tirzepatide"
@@ -31,9 +31,9 @@
     "molecule_evidence_ko": "PT403은 SmartDepot PLGA 세마글루타이드다. Lilly 협력에는 터제파타이드가 명시적으로 포함되지 않는다. 이와 별도로 Peptron 자체 특허 EP4635483A1(우선일 2022-12-16)은 랫드 약동학 데이터를 포함해 독립적으로 제형화된 SmartDepot 터제파타이드 미립구(PT404, 실시예 10)를 개시하고 있으며, 이는 본 엄브렐라 하의 두 번째 자체 개발 분자로 확인된다.",
     "molecule_stages": {
       "semaglutide": {
-        "stage_label": "IND filed",
-        "stage_evidence": "PT403's Phase 1 IND was cleared by Korea's MFDS (announced Nov 19, 2026); dosing of the first subject has not yet begun.",
-        "stage_evidence_ko": "PT403의 임상 1상 IND가 한국 식약처의 승인을 받았다(2026년 11월 19일 발표). 첫 대상자 투여는 아직 시작되지 않았다."
+        "stage_label": "Phase 1",
+        "stage_evidence": "PT403's Phase 1 IND was cleared by Korea's MFDS (announced Nov 19, 2026), and dosing of the first subject began Dec 23, 2026 at Chungnam National University Hospital.",
+        "stage_evidence_ko": "PT403의 임상 1상 IND가 한국 식약처의 승인을 받았다(2026년 11월 19일 발표). 2026년 12월 23일 충남대학교병원에서 첫 대상자 투여가 시작됐다."
       },
       "tirzepatide": {
         "stage_label": "Preclinical",
@@ -47,10 +47,26 @@
     "partner_ko": "Eli Lilly(SmartDepot 내부 R&D 용도의 비독점 글로벌 라이선스, 평가 기간은 2025년 12월 최대 24개월로 연장)",
     "data_point": "~30% body-weight reduction at week 4 in obese-mouse model; Phase 1 human data showed no vomiting/nausea in 16 healthy adults vs. weekly semaglutide (ADA 2026)",
     "data_point_ko": "비만 마우스 모델에서 4주차 약 30% 체중 감소, 임상 1상 인체 데이터에서 건강한 성인 16명 대상 주 1회 세마글루타이드 대비 구토/메스꺼움 없음(ADA 2026)",
-    "last_updated": "2026-11-19",
+    "last_updated": "2026-12-23",
     "last_checked": "2026-12-24"
   },
   "finding_history": [
+    {
+      "id": "f-2026-12-23-001",
+      "date": "2026-12-23",
+      "type": "trial_data_readout",
+      "molecules": ["semaglutide"],
+      "summary": "Peptron began dosing the first subject in PT403's domestic Phase 1 trial on Dec 23, 2026, at Chungnam National University Hospital: 22 healthy adults across 3 dose cohorts, each given a single subcutaneous dose, evaluated for safety, tolerability and PK before any dose-escalation decision; the trial's primary endpoint is safety, not weight-loss efficacy. A Peptron official called the first dose the full-scale start of domestic clinical development for this long-acting semaglutide formulation. Estimated trial completion per the public filing is Nov 30, 2027.",
+      "summary_ko": "펩트론은 2026년 12월 23일 충남대학교병원에서 PT403 국내 임상 1상의 첫 시험대상자 투여를 시작했다. 건강한 성인 22명을 3개 용량군으로 나눠 각각 1회 피하 투여한 뒤 다음 용량 증량 여부를 결정하기 전에 안전성, 내약성, 약동학을 평가하며, 이번 임상시험의 1차 평가지표는 체중 감량 효과가 아닌 안전성이다. 펩트론 관계자는 이번 첫 투여가 이 장기지속형 세마글루타이드 제형의 국내 임상 개발 본격화를 의미한다고 밝혔다. 공시상 임상시험 예상 종료일은 2027년 11월 30일이다.",
+      "source": {
+        "name": "Peptron Begins First Dosing in Phase 1 Trial of 'Once-Monthly' Obesity Drug",
+        "publication": "Asia Business Daily (Asiae)",
+        "url": "https://view.asiae.co.kr/en/article/2026122308482432255",
+        "tier": 2
+      },
+      "confidence": "confirmed",
+      "verification_note": "Independently corroborated by eToday (etoday.co.kr/news/view/2664467), ETNews (etnews.com/20261223000075) and BioSpectator (biospectator.com/news/view/30810), all reporting the same Dec 23, 2026 first-dosing event, 22-subject/3-cohort design and Chungnam National University Hospital site -- clears the two-independent-Tier-2-source confirmation bar."
+    },
     {
       "id": "f-2026-06-19-001",
       "date": "2026-06-19",
