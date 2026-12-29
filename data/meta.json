@@ -2,7 +2,7 @@
   "last_run": {
     "initial_seed": "2026-09-02T00:00:00Z",
     "initial_discovery_test": "2026-09-02T00:00:00Z",
-    "daily_scan": "2026-12-29T06:07:49+09:00",
+    "daily_scan": "2026-12-30T06:07:39+09:00",
     "weekly_sweep": "2026-12-27T09:09:33+09:00",
     "qc_tier2": "2026-12-27T09:09:33+09:00",
     "qc_tier3": null,
@@ -45,7 +45,7 @@
       "escalated": 0,
       "stalled": 0,
       "aged": 22,
-      "notes": "Daily cheap pass, per the skill's Track B3 section, run after Track A's full first pass completed. Aged all 22 unresolved candidates (free date math, always runs). Re-searched the 2 most-stale near_bar pending candidates -- Precision Antibiotics (cand-2026-09-07-001, last checked 2026-12-27, 2 days stale) and HLB Pharmaceutical (cand-2026-10-04-001, last checked 2026-12-28 by Monday's run but still prioritized over the third near_bar candidate); DelSiTech (cand-2026-12-27-001), also near_bar pending, was skipped since it was rechecked as recently as yesterday by Monday's run. Both re-searched candidates reconfirmed no new dated event; confirmed_source/second_dated_event remain unmet on each. No ready_for_promotion candidate was due for cheap-pass recheck (all last refreshed 2026-12-27 by Sunday's weekly deep pass, under the 7-day threshold). No new stalls (the two CSPC merge-case pending candidates remain pending by override; all near_bar pending candidates retain the exception). promotion_bar.evidence/evidence_ko appended on both re-searched candidates; follow_up stamped 2026-12-29 on both (checks_run +1 each)."
+      "notes": "Daily cheap pass, per the skill's Track B3 section, run after Track A's full first pass completed. Aged all 22 unresolved candidates (free date math, always runs). Re-searched the 2 most-stale near_bar pending candidates -- DelSiTech (cand-2026-12-27-001, last checked 2026-12-28, 2 days stale) and Precision Antibiotics (cand-2026-09-07-001, last checked 2026-12-29, 1 day stale); HLB Pharmaceutical (cand-2026-10-04-001), also near_bar pending and last checked 2026-12-29, was skipped this run in favor of the more-stale DelSiTech. Both re-searched candidates reconfirmed no new dated event; confirmed_source/second_dated_event remain unmet on each. No ready_for_promotion candidate was due for cheap-pass recheck (all last refreshed 2026-12-27 by Sunday's weekly deep pass, under the 7-day threshold). No new stalls (the two CSPC merge-case pending candidates remain pending by override; all near_bar pending candidates retain the exception). promotion_bar.evidence/evidence_ko appended on both re-searched candidates; follow_up stamped 2026-12-30 on both (checks_run +1 each)."
     }
   },
   "source_health": {
